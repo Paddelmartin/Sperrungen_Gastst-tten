@@ -1,13 +1,6 @@
 {
- "stand": "07.12.2026",
+ "stand": "09.12.2026",
  "rows": [
-  {
-   "gewaesser": "Spree (Sperrung)",
-   "bereich": "Oberspreewald, im Bereich der Wander- und Radwegbrücke oberhalb der Dubkow Mühle",
-   "zeitraum": "26.10.2026 bis 04.12.2026",
-   "grund": "Erneuerung der Oberbauten der Brücke",
-   "hinweis": "Es kann zu Einschränkungen bzw. Sperrungen der Schifffahrt kommen. Bitte beachten Sie die Hinweise die Ihnen durch die Schifffahrtszeichen gegeben werden. Den Anweisungen der Vor Ort Verantwortlichen ist unbedingt Folge zu leisten."
-  },
   {
    "gewaesser": "Schiffbare Landesgewässer im Oberspreewald (Einschränkungen / Sperrungen)",
    "bereich": "Oberspreewald zwischen Anfang der Schiffbarkeit in Burg (Spreewald) und Ragower Kahnfahrt",
