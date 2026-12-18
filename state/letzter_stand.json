@@ -1,5 +1,5 @@
 {
- "stand": "09.12.2026",
+ "stand": "18.12.2026",
  "rows": [
   {
    "gewaesser": "Schiffbare Landesgewässer im Oberspreewald (Einschränkungen / Sperrungen)",
@@ -14,20 +14,6 @@
    "zeitraum": "19.10.2026 bis 24.03.2027",
    "grund": "Reparaturarbeiten an den Schleusentoren",
    "hinweis": "Vollsperrung! Paddelboote können an der Schleuse umgetragen werden."
-  },
-  {
-   "gewaesser": "Wolschina (Sperrung)",
-   "bereich": "Oberspreewald, zwischen Spree und Uska Luke",
-   "zeitraum": "14.09.2026 bis 18.12.2026",
-   "grund": "Sedimentberäumung",
-   "hinweis": "Vollsperrung! Umfahrung über Spree und Uska Luke"
-  },
-  {
-   "gewaesser": "Obere Ragower Kahnfahrt (Sperrung)",
-   "bereich": "Oberspreewald, zwischen Bahnlinie Cottbus-Berlin und Einmündung in die Spree",
-   "zeitraum": "14.09.2026 bis 18.12.2026, Montag bis Freitag",
-   "grund": "Sedimentberäumung",
-   "hinweis": "Vollsperrung! Fahrzeuge des Hafenbetreibers und des Bootsverleihs können nach Rücksprache mit dem Vor Ort Verantwortlichen passieren"
   },
   {
    "gewaesser": "Lehder Graben (Sperrung)",
